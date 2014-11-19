@@ -6,6 +6,7 @@
 * [[软件包依赖|软件包依赖]]
 * [[配置文件释义|配置文件释义]]
 * [[可执行工具|可执行工具]]
+* [[常见的麻烦|常见的麻烦]]
 
 ### 拓展 RootPanel
 
@@ -15,3 +16,9 @@
 
 * [[代码风格|代码风格]]
 * [[独立工作|独立工作]]
+
+### 链接
+
+* [更新日志](https://github.com/jysperm/RootPanel/blob/master/CHANGELOG.md)
+* [INSTALL.md](https://github.com/jysperm/RootPanel/blob/master/INSTALL.md)
+* [LICENSE](https://github.com/jysperm/RootPanel/blob/master/LICENSE)

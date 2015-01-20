@@ -11,6 +11,14 @@
 
 ### 使用 RootPanel
 
+* 应用：[[WordPress|App:WordPress]], [[Typecho|App:Typecho]], [[Ghost|App:Ghost]]
+* FAQ: [[财务|FAQ：财务 (RP 主机)]]，[[域名|FAQ：域名 (RP 主机)]]，[[客服|FAQ：客服 (RP 主机)]]
+* Linux: [[文件系统|Linux:Filesystem]]，[[SSH|Linux:SSH]]
+* Nginx: [[配置文件|Nginx:JSON-Configure]]
+* 环境: [[PHP|Runtime:PHP]]
+
+### 部署 RootPanel
+
 * [[配置文件]]
 * [[安全话题]]
 * [[可执行工具]]

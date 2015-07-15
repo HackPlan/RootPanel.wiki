@@ -3,17 +3,17 @@
 
 ### 核心概念
 
-* [[插件 (v0.8.1)|插件]]
-* [[元件 (v0.8.1)|元件]]
-* [[钩子 (v0.8.1)|钩子]]
-* [[多节点 (v0.8.1)|多节点]]
-* [[付费计划 (v0.8.1)|付费计划]]
+* [[插件 (v0.9)|插件]]
+* [[元件 (v0.9)|元件]]
+* [[钩子 (v0.9)|钩子]]
+* [[多节点 (v0.9)|多节点]]
+* [[付费计划 (v0.9)|付费计划]]
 
 ### 使用 RootPanel
 
 * 应用：[[WordPress|App:WordPress]], [[Typecho|App:Typecho]], [[Ghost|App:Ghost]]
 * FAQ: [[财务|FAQ：财务 (RP 主机)]]，[[域名|FAQ：域名 (RP 主机)]]，[[客服|FAQ：客服 (RP 主机)]]
-* Linux: [[文件系统|Linux:Filesystem]]，[[SSH|Linux:SSH]]
+* Linux: [[文件系统|Linux-Filesystem]]，[[SSH|Linux:SSH]]
 * Nginx: [[配置文件|Nginx:JSON-Configure]]
 * 环境: [[PHP|Runtime:PHP]]
 
